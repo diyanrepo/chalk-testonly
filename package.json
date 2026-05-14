@@ -1,0 +1,12 @@
+{
+  "name": "dummy-npm-package",
+  "version": "1.0.0",
+  "description": "A dummy npm package",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
